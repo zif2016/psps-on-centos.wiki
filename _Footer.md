@@ -1,0 +1,1 @@
+![Linux CentOS 6.7](https://wiki.centos.org/wiki/common/modern-CentOS-logo.png)
